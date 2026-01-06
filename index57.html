@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>faroha واتس</title>
+    <link rel="stylesheet" href="55.css">
+</head>
+<body>
+    <div class="app">
+        <div class="sidebar">
+            <h2>المحادثات</h2>
+            <ul id="chat-list" class="chat-list"></ul>
+            <div class="add-contact">
+                <input type="text" id="new-contact-name" placeholder="اسم جهة الاتصال الجديدة">
+                <button id="add-contact-btn">إضافة</button>
+            </div>
+        </div>
+        <div class="chat-window">
+            <div id="chat-header" class="chat-header">اختر محادثة</div>
+            <div id="messages" class="messages"></div>
+            <div class="input-area">
+                <input type="text" id="message-input" placeholder="اكتب رسالة...">
+                <button id="emoji-btn">😊</button>
+                <button id="send-btn">إرسال</button>
+                <div id="emoji-picker" class="emoji-picker">
+                    <button onclick="addEmoji('😊')">😊</button>
+                    <button onclick="addEmoji('❤️')">❤️</button>
+                    <button onclick="addEmoji('👍')">👍</button>
+                    <!-- أضف المزيد -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="56.js"></script>
+</body>
+</html>
